@@ -797,6 +797,7 @@ PRODUCT_PACKAGES += \
     lib3a.ae \
     lib3a.ae.stat \
     lib3a.af.assist \
+    lib3a.af.assist.models \
     lib3a.af.assist.utils \
     lib3a.af.core \
     lib3a.af \
@@ -827,10 +828,11 @@ PRODUCT_PACKAGES += \
     libSonyIMX519PdafLibraryWrapper \
     lib_bsscore \
     libacdk \
-    libadsprpc \
     libaiawb_moon \
+    libaiawb_moon_model \
     libaiawb_p1ggm \
     libaiawb_sun \
+    libaiawb_sun_model \
     libainrcore \
     libarmnn \
     libarmnn_ndk.mtk.vndk \
@@ -896,7 +898,6 @@ PRODUCT_PACKAGES += \
     libcameracustom.camera.sensors \
     libcameracustom.eis \
     libcameracustom \
-    libcdsprpc \
     libcomposer_ext \
     libdip_drv \
     libdip_imem \
@@ -1116,8 +1117,6 @@ PRODUCT_PACKAGES += \
     imx615_mipi_raw20817_tuning \
     imx682_mipi_raw_20615_tuning \
     imx766_mipi_raw20817_tuning \
-    libBokehPre \
-    libCOppLceTonemapAPI \
     libCamera_gc02m1bmipimono20817_E2EHDR_Preview \
     libCamera_gc02m1bmipimono20817_E2EHDR_Video \
     libCamera_gc02m1bmipimono20817_Face_Capture \
@@ -1495,21 +1494,10 @@ PRODUCT_PACKAGES += \
     libCamera_ov02b10mipiraw20615_Video_4k \
     libDeVIS \
     libEIS \
-    libFilterWrapper \
     libOGLManager \
     libRbsFlow \
     libRbsFlow_cap \
-    libSuperTextWrapper \
     libVideoEnhance \
-    libWaterMark \
-    lib_rectify \
-    libadsprpc_odm \
-    libaiseg \
-    libalCFR \
-    libanc_np-loader \
-    libapsexif \
-    libapsjpeg \
-    libapspng \
     libcamera_core_hwi_odm \
     libegis_hal \
     libgf_hal_G2 \
@@ -1517,14 +1505,10 @@ PRODUCT_PACKAGES += \
     libgf_hal_G5 \
     libgf_hal_G6 \
     libgf_hal_G7 \
-    libhyperlapse \
     libmindroid-app \
     libmindroid-framework \
-    libml_util \
-    libmotionblur \
     libmpbase \
     libneuron_runtime_odm \
-    libnp-loader \
     libocam_common_odm \
     liboplus_platform_hwi_odm \
     libormshalclient \
@@ -1533,7 +1517,6 @@ PRODUCT_PACKAGES += \
     libtfavib \
     libtflite_mtk_static \
     libui_oplus \
-    libwatermark_photo \
     oplus.sensors.ssc \
     ov02b10_mipi_raw_20615_tuning \
     vendor.oplus.hardware.biometrics.fingerprint@2.1_odm \
