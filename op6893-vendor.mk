@@ -1538,7 +1538,6 @@ PRODUCT_PACKAGES += \
     ov02b10_mipi_raw_20615_tuning \
     vendor.oplus.hardware.biometrics.fingerprint@2.1_odm \
     vendor.oplus.hardware.cammidasservice@1.0_odm \
-    vendor.oplus.hardware.commondcs@1.0_odm \
     vendor.oplus.hardware.engineer@1.0 \
     vendor.oplus.hardware.subsys-V1-ndk_platform \
     EngineerMode \

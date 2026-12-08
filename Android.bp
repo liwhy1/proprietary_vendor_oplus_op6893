@@ -34424,35 +34424,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.oplus.hardware.commondcs@1.0_odm",
-    stem: "vendor.oplus.hardware.commondcs@1.0",
-    owner: "oplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/vendor.oplus.hardware.commondcs@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.oplus.hardware.engineer@1.0",
     owner: "oplus",
     strip: {
@@ -36859,7 +36830,7 @@ cc_prebuilt_binary {
                 "vendor.oplus.hardware.osense.client@1.0",
                 "libosensehalclient",
                 "vendor.oplus.hardware.performance@1.0_odm",
-                "vendor.oplus.hardware.commondcs@1.0_odm",
+                "vendor.oplus.hardware.commondcs@1.0",
                 "libhardware",
                 "libcutils",
                 "libc++",
