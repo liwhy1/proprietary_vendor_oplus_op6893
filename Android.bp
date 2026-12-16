@@ -36847,9 +36847,9 @@ install_symlink {
 }
 
 install_symlink {
-    name: "vendor_lib64_ibneuron_runtime_so",
+    name: "vendor_lib64_libneuron_runtime_so",
     soc_specific: true,
-    installed_location: "lib64/ibneuron_runtime.so",
+    installed_location: "lib64/libneuron_runtime.so",
     symlink_target: "/vendor/lib64/mt6893/libneuron_runtime.so",
 }
 

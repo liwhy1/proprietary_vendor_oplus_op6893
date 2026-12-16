@@ -1659,6 +1659,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmtk_drvb_so \
     vendor_lib64_libneuron_platform_vpu_so \
     vendor_lib64_libneuron_runtime_5_so \
-    vendor_lib64_ibneuron_runtime_so \
+    vendor_lib64_libneuron_runtime_so \
     vendor_lib64_libnir_neon_driver_so \
     vendor_lib64_libpq_prot_so
