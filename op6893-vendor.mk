@@ -1508,7 +1508,6 @@ PRODUCT_PACKAGES += \
     libmindroid-app \
     libmindroid-framework \
     libmpbase \
-    libneuron_runtime_odm \
     libocam_common_odm \
     liboplus_platform_hwi_odm \
     libormshalclient \
