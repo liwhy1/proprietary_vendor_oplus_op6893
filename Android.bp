@@ -7611,6 +7611,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libunwindstack_vendor.so",
             ],
             shared_libs: [
+                "libbase_shim",
                 "libbase",
                 "liblog",
                 "liblzma",
@@ -7625,6 +7626,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libunwindstack_vendor.so",
             ],
             shared_libs: [
+                "libbase_shim",
                 "libbase",
                 "liblog",
                 "liblzma",
