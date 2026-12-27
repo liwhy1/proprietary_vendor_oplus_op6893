@@ -647,6 +647,7 @@ PRODUCT_PACKAGES += \
     libtranslator_mdmi_v2.8.2 \
     libtranslator_utils \
     libudf \
+    libunwindstack_vendor \
     liburee_meta_drmkeyinstall \
     libvcodec_oal \
     libvcodecdrv_header_stub \
